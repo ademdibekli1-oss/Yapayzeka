@@ -1,0 +1,20 @@
+BİLÂD-I MÜTENÂFİSE — V3 BÜYÜK STRATEJİ GÜNCELLEMESİ
+
+Bu paket, mevcut Bilâd oyun dosyasını temel alır ve çalışan sistemleri koruyarak Strateji Merkezi ekler.
+
+YENİLİKLER
+- Ana Sayfa altında Strateji Merkezi sekmesi
+- Ekonomi, bölge kontrolü, savaş ve siyaset verilerini bir arada gösteren yönetim özeti
+- Kaynak deposu, fabrika ve siyasi süreç kısayolları
+- Dört seviyelendirilebilir ulusal yatırım projesi: altyapı, sanayi, lojistik, eğitim
+- Proje seviyeleri ve toplam yatırım miktarı mevcut oyun kaydında saklanır
+- Mobil navigasyon ve alt menü kullanılabilirliği iyileştirmeleri
+
+KURULUM
+1. Önce mevcut oyunun ve kayıtlarının yedeğini al.
+2. HTML dosyasını mevcut projenin index.html dosyasıyla değiştir.
+3. Projede zaten kullanılan takvim.js ve harita.js dosyalarını aynı klasörde tut.
+4. Oyunu bir web sunucusu üzerinden açman önerilir.
+
+ÖNEMLİ TEKNİK NOT
+Bu V3 paketi mevcut tek oyunculu/yerel oyun mimarisini geliştirir. Ulusal yatırım seviyeleri yerel oyun kaydında saklanır; bunlar henüz merkezi MMO sunucusunda senkronize edilmez. Gerçek çok oyunculu ortak ekonomi, siyasi oylama ve savaş otoritesi için backend API entegrasyonu ayrıca tamamlanmalıdır. Proje yatırımları şu sürümde kalıcı ilerleme/istatistik sistemidir; üretim veya savaş formüllerine otomatik bonus verdiği iddia edilmez.
